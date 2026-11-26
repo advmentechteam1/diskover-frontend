@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plan My Trip — Diskovar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Diskovar Home">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        <span class="logo-text">DISK<span class="logo-pin">O</span>VAR</span>
+      </a>
+
+      <nav class="navbar__nav" id="mainNav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div class="nav-dropdown" id="destDropdown">
+          <button type="button" class="nav-link nav-dropdown__btn" aria-expanded="false">
+            Destinations
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="mega-menu" id="megaMenu">
+            <div class="mega-menu__grid">
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=160&q=75" alt="Osaka" />
+                <div><span>Things To Do In</span><strong>Osaka</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=160&q=75" alt="London" />
+                <div><span>Things To Do In</span><strong>London</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=160&q=75" alt="Maldives" />
+                <div><span>Things To Do In</span><strong>Maldives</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=160&q=75" alt="Rome" />
+                <div><span>Things To Do In</span><strong>Rome</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=160&q=75" alt="Greece" />
+                <div><span>Things To Do In</span><strong>Greece</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=160&q=75" alt="Canada" />
+                <div><span>Things To Do In</span><strong>Canada</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=160&q=75" alt="Paris" />
+                <div><span>Things To Do In</span><strong>Paris</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=160&q=75" alt="Turkey" />
+                <div><span>Things To Do In</span><strong>Turkey</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=160&q=75" alt="Indonesia" />
+                <div><span>Things To Do In</span><strong>Indonesia</strong></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <div class="lang-dropdown" id="langDropdown">
+          <button type="button" class="lang-btn" id="langBtn" aria-label="Language and Currency">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span id="langLabel">EN | USD</span>
+          </button>
+        </div>
+
+        <a href="plan-my-trip.html" class="btn-plan-trip active">Plan My Trip</a>
+
+        <button type="button" class="btn-user-icon" id="openAuthModal" aria-label="User Account">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= PLAN MY TRIP HERO ================= -->
+  <section class="plan-hero">
+    <div class="plan-hero__bg">
+      <img
+        src="https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1920&q=80"
+        alt="Scenic mountains and hot air balloons"
+      />
+      <div class="plan-hero__overlay"></div>
+    </div>
+    <div class="container plan-hero__content">
+      <span class="eyebrow-italic plan-hero__eyebrow">Plan Your Journey</span>
+      <h1 class="plan-hero__title">Plan My Trip</h1>
+      <p class="plan-hero__subtitle">
+        Connect with verified local experts to customize your private journey. Fill out your details in 3 quick steps!
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= 3-STEP TRIP PLANNER WIZARD ================= -->
+  <section class="plan-wizard-section">
+    <div class="container">
+      <div class="plan-wizard-card" id="planWizard">
+        <!-- Stepper Header -->
+        <div class="wizard-stepper">
+          <button type="button" class="wizard-step is-active" data-step="1">
+            <span class="wizard-step__num">1</span>
+            <span class="wizard-step__label">1. Trip Details</span>
+          </button>
+          <span class="wizard-step__line"></span>
+          <button type="button" class="wizard-step" data-step="2">
+            <span class="wizard-step__num">2</span>
+            <span class="wizard-step__label">2. Contact Info</span>
+          </button>
+          <span class="wizard-step__line"></span>
+          <button type="button" class="wizard-step" data-step="3">
+            <span class="wizard-step__num">3</span>
+            <span class="wizard-step__label">3. Summary</span>
+          </button>
+        </div>
+
+        <form id="tripWizardForm" novalidate>
+          <!-- STEP 1: TRIP DETAILS -->
+          <div class="wizard-panel is-active" data-panel="1">
+            <div class="form-group">
+              <label for="cityTagInput">
+                I am travelling to <span class="req">*</span>
+                <small style="font-weight:400;color:#6b7280;">(Select one or multiple cities from the same country)</small>
+              </label>
+              <div class="city-tags-box" id="cityTagsBox">
+                <div class="city-tags-list" id="cityTagsList"></div>
+                <input
+                  type="text"
+                  id="cityTagInput"
+                  placeholder="Type a city (e.g. Berlin, Mumbai, Paris)..."
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="wizard-row-3">
+              <div class="form-group">
+                <label for="tripDateRange">Select Date Range <span class="req">*</span></label>
+                <div class="input-icon-wrap">
+                  <input type="text" id="tripDateRange" value="05/Nov/2026 to 10/Nov/2026" />
+                  <span class="input-icon-right">&#128197;</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Arrival Time</label>
+                <div class="time-picker-box">
+                  <select id="arrHour" aria-label="Arrival Hour">
+                    <option>10</option><option>08</option><option>09</option><option>11</option><option>12</option>
+                  </select>
+                  <span>:</span>
+                  <select id="arrMin" aria-label="Arrival Minute">
+                    <option>00</option><option>15</option><option>30</option><option>45</option>
+                  </select>
+                  <div class="ampm-toggle" data-target="arrAmPm">
+                    <button type="button" class="is-active" data-val="AM">AM</button>
+                    <button type="button" data-val="PM">PM</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Departure Time</label>
+                <div class="time-picker-box">
+                  <select id="depHour" aria-label="Departure Hour">
+                    <option>06</option><option>07</option><option>08</option><option>09</option><option>10</option>
+                  </select>
+                  <span>:</span>
+                  <select id="depMin" aria-label="Departure Minute">
+                    <option>00</option><option>15</option><option>30</option><option>45</option>
+                  </select>
+                  <div class="ampm-toggle" data-target="depAmPm">
+                    <button type="button" data-val="AM">AM</button>
+                    <button type="button" class="is-active" data-val="PM">PM</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <label class="checkbox-inline">
+              <input type="checkbox" id="unsureTimings" />
+              <span>Not yet sure about my timings</span>
+            </label>
+
+            <div class="wizard-row-2">
+              <div class="counter-box">
+                <span>Adults</span>
+                <div class="counter-ctrl">
+                  <button type="button" class="counter-btn" data-counter="adults" data-delta="-1">&minus;</button>
+                  <strong id="adultsCount">1</strong>
+                  <button type="button" class="counter-btn" data-counter="adults" data-delta="1">+</button>
+                </div>
+              </div>
+
+              <div class="counter-box">
+                <span>Child (0-12y)</span>
+                <div class="counter-ctrl">
+                  <button type="button" class="counter-btn" data-counter="children" data-delta="-1">&minus;</button>
+                  <strong id="childrenCount">0</strong>
+                  <button type="button" class="counter-btn" data-counter="children" data-delta="1">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 18px;">
+              <label>I need a guide who speaks</label>
+              <div class="lang-chips" id="guideLangChips">
+                <button type="button" class="lang-chip is-active" data-lang="English">English</button>
+                <button type="button" class="lang-chip" data-lang="French">French</button>
+                <button type="button" class="lang-chip" data-lang="Spanish">Spanish</button>
+                <button type="button" class="lang-chip" data-lang="German">German</button>
+                <button type="button" class="lang-chip" data-lang="Italian">Italian</button>
+                <button type="button" class="lang-chip" data-lang="Hindi">Hindi</button>
+                <button type="button" class="lang-chip" data-lang="Japanese">Japanese</button>
+                <button type="button" class="lang-chip" data-lang="Arabic">Arabic</button>
+                <button type="button" class="lang-chip" data-lang="Mandarin">Mandarin</button>
+              </div>
+              <div class="other-lang-row">
+                <span>Or choose another language</span>
+                <select id="otherGuideLang">
+                  <option value="English">English</option>
+                  <option value="Portuguese">Portuguese</option>
+                  <option value="Russian">Russian</option>
+                  <option value="Korean">Korean</option>
+                  <option value="Turkish">Turkish</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 18px;">
+              <label>I need assistance with</label>
+              <div class="assist-grid" id="assistGrid">
+                <button type="button" class="assist-card" data-assist="Transportation">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"/><circle cx="6.5" cy="16.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>
+                  Transportation
+                </button>
+                <button type="button" class="assist-card" data-assist="Airport transfer">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+                  Airport transfer
+                </button>
+                <button type="button" class="assist-card" data-assist="Accommodation">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+                  Accommodation
+                </button>
+                <button type="button" class="assist-card is-active" data-assist="Local guide only">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  Local guide only
+                </button>
+              </div>
+            </div>
+
+            <div class="wizard-actions wizard-actions--end">
+              <button type="button" class="btn-primary" id="toStep2">Next &rarr;</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: CONTACT INFO -->
+          <div class="wizard-panel" data-panel="2">
+            <div class="wizard-row-2">
+              <div class="form-group">
+                <label for="wizName">Full Name <span class="req">*</span></label>
+                <input type="text" id="wizName" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="wizEmail">Email Address <span class="req">*</span></label>
+                <input type="email" id="wizEmail" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="wizard-row-2" style="margin-top: 14px;">
+              <div class="form-group">
+                <label for="wizPhone">Phone / WhatsApp <span class="req">*</span></label>
+                <input type="tel" id="wizPhone" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="form-group">
+                <label for="wizBudget">Estimated Budget (Optional)</label>
+                <select id="wizBudget">
+                  <option value="Flexible">Flexible</option>
+                  <option value="$500 - $1,000">$500 - $1,000</option>
+                  <option value="$1,000 - $2,500">$1,000 - $2,500</option>
+                  <option value="$2,500+">$2,500+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 14px;">
+              <label for="wizNotes">Special Preferences or Notes</label>
+              <textarea id="wizNotes" rows="4" placeholder="Tell us about interests, food preferences, or must-see places..."></textarea>
+            </div>
+
+            <div class="wizard-actions">
+              <button type="button" class="btn-outline" id="backToStep1">&larr; Back</button>
+              <button type="button" class="btn-primary" id="toStep3">Next &rarr;</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: SUMMARY -->
+          <div class="wizard-panel" data-panel="3">
+            <h3 class="summary-heading">Review Your Trip Request</h3>
+            <div class="summary-box" id="wizardSummaryBox"></div>
+
+            <div class="wizard-actions">
+              <button type="button" class="btn-outline" id="backToStep2">&larr; Back</button>
+              <button type="submit" class="btn-primary">Submit Trip Request &rarr;</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Trust Highlights Below Wizard -->
+      <div class="plan-trust-strip">
+        <div class="plan-trust-item">
+          <span class="plan-trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <div>
+            <strong>Verified Local Experts</strong>
+            <span>Vetted guides &amp; certified operators</span>
+          </div>
+        </div>
+        <div class="plan-trust-item">
+          <span class="plan-trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
+          </span>
+          <div>
+            <strong>100% Customised Itineraries</strong>
+            <span>Tailored to your pace &amp; interests</span>
+          </div>
+        </div>
+        <div class="plan-trust-item">
+          <span class="plan-trust-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
+          <div>
+            <strong>Zero Planning Fees</strong>
+            <span>Free quotes with transparent pricing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY PLAN WITH DISKOVAR ================= -->
+  <section class="plan-why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Promise</span>
+        <h2 class="section-title">Why Plan With Diskovar?</h2>
+        <p class="section-subtitle">We connect you with the world's best local travel experts — fast, free, and fully personalised.</p>
+      </div>
+      <div class="plan-why-grid">
+        <div class="plan-why-card">
+          <div class="plan-why-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Verified Local Experts</h3>
+          <p>Every guide and operator is background-checked, reviewed by travellers, and certified by Diskovar's quality team.</p>
+        </div>
+        <div class="plan-why-card scroll-reveal">
+          <div class="plan-why-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/></svg>
+          </div>
+          <h3>100% Custom Itineraries</h3>
+          <p>No cookie-cutter tours. Your trip is built around your pace, interests, and budget — from scratch, every time.</p>
+        </div>
+        <div class="plan-why-card scroll-reveal">
+          <div class="plan-why-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Zero Planning Fees</h3>
+          <p>Submit your request for free and receive competitive quotes — pay only when you're happy and confirmed.</p>
+        </div>
+        <div class="plan-why-card scroll-reveal">
+          <div class="plan-why-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>24/7 Support</h3>
+          <p>Your Diskovar trip manager is reachable before, during, and after your journey — no matter the timezone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= POPULAR TRIP CATEGORIES ================= -->
+  <section class="plan-categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Explore by Type</span>
+        <h2 class="section-title">Popular Trip Categories</h2>
+        <p class="section-subtitle">Pick a travel style and let our experts craft the perfect plan for you.</p>
+      </div>
+      <div class="plan-categories-scroll">
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=75" alt="Beach" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>Beach &amp; Islands</h3>
+            <span>Maldives, Bali, Santorini…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400&q=75" alt="Mountains" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>Mountains &amp; Trekking</h3>
+            <span>Himalayas, Alps, Andes…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=400&q=75" alt="City" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>City Breaks</h3>
+            <span>Tokyo, Paris, New York…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1543349689-9a4d426bee8e?auto=format&fit=crop&w=400&q=75" alt="Culture" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>Culture &amp; Heritage</h3>
+            <span>Kyoto, Rome, Cairo…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=400&q=75" alt="Adventure" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>Adventure &amp; Sports</h3>
+            <span>Safari, Diving, Skiing…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+        <a href="plan-my-trip.html" class="plan-cat-card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=400&q=75" alt="Food" />
+          <div class="plan-cat-card__overlay"></div>
+          <div class="plan-cat-card__body">
+            <h3>Food &amp; Wine</h3>
+            <span>Tuscany, Lyon, Osaka…</span>
+            <div class="plan-cat-card__cta">Plan This →</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="plan-howitworks">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow" style="color:var(--accent);">Simple Process</span>
+        <h2 class="section-title" style="color:#fff;">How It Works</h2>
+        <p class="section-subtitle" style="color:rgba(255,255,255,0.65);">From your first click to your first adventure — in 3 easy steps.</p>
+      </div>
+      <div class="hiw-steps">
+        <div class="hiw-step scroll-reveal">
+          <div class="hiw-step__num">1</div>
+          <h3>Submit Your Request</h3>
+          <p>Fill out the 3-step planner with your destination, dates, and preferences. Takes less than 3 minutes.</p>
+        </div>
+        <div class="hiw-step scroll-reveal">
+          <div class="hiw-step__num">2</div>
+          <h3>Get Matched</h3>
+          <p>Our team reviews your request and matches you with the best-fit local guide or operator within 24 hours.</p>
+        </div>
+        <div class="hiw-step scroll-reveal">
+          <div class="hiw-step__num">3</div>
+          <h3>Confirm &amp; Explore</h3>
+          <p>Review your custom itinerary, confirm the booking, and pack your bags — the adventure starts here!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="plan-testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Happy Travellers</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+        <p class="section-subtitle">Real experiences, real reviews — from people just like you.</p>
+      </div>
+      <div class="plan-testi-grid">
+        <div class="plan-testi-card scroll-reveal">
+          <div class="plan-testi-stars">★★★★★</div>
+          <blockquote>"Diskovar made planning our Japan trip unbelievably easy. Our guide Kenji was phenomenal — he took us to spots no travel blog would ever mention."</blockquote>
+          <div class="plan-testi-author">
+            <div class="plan-testi-avatar">SR</div>
+            <div>
+              <strong>Suresh Rajan</strong>
+              <span>Trip to Tokyo &amp; Kyoto, Japan</span>
+            </div>
+          </div>
+        </div>
+        <div class="plan-testi-card scroll-reveal">
+          <div class="plan-testi-stars">★★★★★</div>
+          <blockquote>"I submitted my request on a Tuesday and had a full Santorini itinerary by Wednesday morning. The process was seamless and completely free!"</blockquote>
+          <div class="plan-testi-author">
+            <div class="plan-testi-avatar">AK</div>
+            <div>
+              <strong>Anika Krishnamurti</strong>
+              <span>Trip to Santorini, Greece</span>
+            </div>
+          </div>
+        </div>
+        <div class="plan-testi-card scroll-reveal">
+          <div class="plan-testi-stars">★★★★★</div>
+          <blockquote>"The 24/7 support was a lifesaver when our flight changed. The team reorganised the entire itinerary overnight without any extra charges."</blockquote>
+          <div class="plan-testi-author">
+            <div class="plan-testi-avatar">MH</div>
+            <div>
+              <strong>Marc Hoffmann</strong>
+              <span>Morocco Desert Adventure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER & FOOTER ================= -->
+  <footer class="footer" id="footer">
+    <div class="footer__decor footer__decor--left" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="currentColor"><path d="M40 190 C45 140 50 110 65 80 C45 90 25 100 10 115 C20 90 40 75 62 70 C40 60 20 55 5 55 C25 45 48 48 68 60 C60 38 50 20 40 5 C58 18 72 36 78 58 C88 38 105 22 125 15 C110 32 98 48 90 66 C115 58 140 58 165 65 C138 70 112 75 90 82 C110 95 130 112 145 132 C120 118 98 102 80 92 C70 120 65 150 62 190 Z" /></svg>
+    </div>
+    <div class="footer__decor footer__decor--right" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="currentColor"><path d="M160 190 C155 140 150 110 135 80 C155 90 175 100 190 115 C180 90 160 75 138 70 C160 60 180 55 195 55 C175 45 152 48 132 60 C140 38 150 20 160 5 C142 18 128 36 122 58 C112 38 95 22 75 15 C90 32 102 48 110 66 C85 58 60 58 35 65 C62 70 88 75 110 82 C90 95 70 112 55 132 C80 118 102 102 120 92 C130 120 135 150 138 190 Z" /></svg>
+    </div>
+
+    <div class="container">
+      <div class="newsletter">
+        <h3 class="newsletter__title">Sign up now for amazing travel offers and deals!</h3>
+        <form class="newsletter__form" id="newsletterForm">
+          <span class="newsletter__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </span>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email ..." required />
+          <button type="submit" class="newsletter__submit">SUBSCRIBE</button>
+        </form>
+        <p class="newsletter__note">
+          We are committed to protecting your <a href="#footer"><strong>privacy policy</strong></a>.
+        </p>
+      </div>
+
+      <hr class="footer__divider" />
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">DISK<span class="logo-pin-dark">O</span>VAR</div>
+          <p class="footer__tagline">
+            Discover world-class destinations and create memorable travel experiences with Diskovar.
+          </p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html#faq">How It Works</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="index.html#partner-cta">Become a Guide</a></li>
+            <li><a href="index.html#partner-cta">Become an Operator</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Payment Policy</a></li>
+            <li><a href="#">Cancellation &amp; Refund Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#" class="open-auth-trigger">Register</a></li>
+            <li><a href="#" class="open-auth-trigger">Login</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html#group-tours">Group Tour</a></li>
+            <li><a href="index.html#private-tours">Private Tour</a></li>
+            <li><a href="plan-my-trip.html">Plan Your Trip</a></li>
+            <li><a href="index.html#guides">Tour Guide Profiles</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="about.html#faq">How It Works</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 <span class="accent-text">Diskovar</span>. All rights reserved.</p>
+        <div class="footer__payments">
+          <span>Payment Channels</span>
+          <span class="pay-badge pay-badge--visa">VISA</span>
+          <span class="pay-badge pay-badge--mc" aria-label="Mastercard">
+            <span class="mc-c1"></span><span class="mc-c2"></span>
+          </span>
+          <span class="pay-badge pay-badge--disc">DISCOVER</span>
+          <span class="pay-badge pay-badge--apay">Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE MODAL ================= -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 class="modal__title" id="modalTitle">Plan My Trip</h3>
+      <p class="modal__subtitle" id="modalSubtitle"></p>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

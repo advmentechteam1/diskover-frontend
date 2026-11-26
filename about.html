@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Diskovar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Diskovar Home">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        <span class="logo-text">DISK<span class="logo-pin">O</span>VAR</span>
+      </a>
+
+      <nav class="navbar__nav" id="mainNav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <div class="nav-dropdown" id="destDropdown">
+          <button type="button" class="nav-link nav-dropdown__btn" aria-expanded="false">
+            Destinations
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="mega-menu" id="megaMenu">
+            <div class="mega-menu__grid">
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=160&q=75" alt="Osaka" />
+                <div><span>Things To Do In</span><strong>Osaka</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=160&q=75" alt="London" />
+                <div><span>Things To Do In</span><strong>London</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=160&q=75" alt="Maldives" />
+                <div><span>Things To Do In</span><strong>Maldives</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=160&q=75" alt="Rome" />
+                <div><span>Things To Do In</span><strong>Rome</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=160&q=75" alt="Greece" />
+                <div><span>Things To Do In</span><strong>Greece</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=160&q=75" alt="Canada" />
+                <div><span>Things To Do In</span><strong>Canada</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=160&q=75" alt="Paris" />
+                <div><span>Things To Do In</span><strong>Paris</strong></div>
+              </a>
+              <a href="index.html#destinations" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=160&q=75" alt="Turkey" />
+                <div><span>Things To Do In</span><strong>Turkey</strong></div>
+              </a>
+              <a href="index.html#tour-countries" class="mega-menu__item">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=160&q=75" alt="Indonesia" />
+                <div><span>Things To Do In</span><strong>Indonesia</strong></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <div class="lang-dropdown" id="langDropdown">
+          <button type="button" class="lang-btn" id="langBtn" aria-label="Language and Currency">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <span id="langLabel">EN | USD</span>
+          </button>
+          <div class="lang-dropdown__menu">
+            <button type="button" data-lang="EN | USD">EN | USD</button>
+            <button type="button" data-lang="EN | EUR">EN | EUR</button>
+            <button type="button" data-lang="EN | GBP">EN | GBP</button>
+            <button type="button" data-lang="FR | EUR">FR | EUR</button>
+          </div>
+        </div>
+
+        <a href="plan-my-trip.html" class="btn-plan-trip">Plan My Trip</a>
+
+        <button type="button" class="btn-user-icon" id="openAuthModal" aria-label="User Account">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ABOUT HERO (SPLIT EDITORIAL) ================= -->
+  <section class="about-hero about-hero--split">
+    <div class="container about-split-grid">
+      <div class="about-split-copy">
+        <span class="about-split-eyebrow">OUR STORY &amp; MISSION</span>
+        <h1 class="about-split-title">Discover the World,<br /><span>Led by Locals</span></h1>
+        <p class="about-split-desc">
+          Diskovar connects curious travellers with vetted local guides and boutique tour operators — turning every trip into an authentic, personal story.
+        </p>
+        <div class="about-split-stats">
+          <div class="about-split-stat">
+            <strong>150+</strong>
+            <span>Destinations</span>
+          </div>
+          <div class="about-split-stat">
+            <strong>1,200+</strong>
+            <span>Verified Guides</span>
+          </div>
+          <div class="about-split-stat">
+            <strong>4.9 &#9733;</strong>
+            <span>Guest Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-split-media">
+        <div class="about-split-frame">
+          <img
+            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+            alt="Scenic mountain lake and travel boat at sunrise"
+          />
+          <div class="about-split-badge">
+            <span class="about-split-badge__dot"></span>
+            <div>
+              <strong>Trusted Worldwide</strong>
+              <span>50,000+ Happy Travellers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DISCOVER DIFFERENTLY ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="about-intro">
+        <!-- Left Photo + Review Card -->
+        <div class="about-intro__media">
+          <img
+            src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=900&q=80"
+            alt="Travelers hiking in scenic mountains"
+          />
+          <div class="review-float-card">
+            <p class="review-float-card__quote">
+              "Traveling with this agency was truly life changing. Every detail was perfectly organized from flights."
+            </p>
+            <div class="review-float-card__meta">
+              <div class="avatar-stack" aria-hidden="true">
+                <span>A</span><span>M</span><span>S</span>
+              </div>
+              <span class="review-score">4.8</span>
+              <div class="review-stars">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <small>Based on 500+ reviews</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Copy -->
+        <div class="about-intro__body">
+          <span class="eyebrow-caps">ABOUT US</span>
+          <h2 class="about-heading-lg">Discover the World Differently with Diskovar</h2>
+          <p class="about-p">
+            Travel is more than visiting places. It is about discovering new cultures, meeting local people, exploring hidden gems and creating experiences that stay with you long after the journey ends.
+          </p>
+          <p class="about-p">
+            At Diskovar, we believe every journey should be personal, meaningful and memorable.
+          </p>
+          <p class="about-p">
+            We are an online travel marketplace that connects travellers with independent local tour guides, tour operators and travel professionals across destinations worldwide.
+          </p>
+          <p class="about-p">
+            Whether you are looking for a private city tour, a cultural experience, a historical exploration, a countryside excursion or a multi-day journey, Diskovar helps you discover experiences that match your interests and travel preferences.
+          </p>
+
+          <div class="goal-callout">
+            <div class="goal-callout__icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+            </div>
+            <p>
+              <strong>Our goal is simple:</strong> to make discovering and booking local travel experiences easier, more convenient and more personalised.
+            </p>
+          </div>
+
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <span class="trust-badge__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </span>
+              <span>Verified Local Guides</span>
+            </div>
+            <div class="trust-badge">
+              <span class="trust-badge__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </span>
+              <span>Professional &amp; Certified</span>
+            </div>
+          </div>
+
+          <a href="index.html#destinations" class="btn-primary">Explore Popular Tours &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR STORY & WHAT WE DO ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="two-col-cards">
+        <!-- Our Story -->
+        <article class="info-card">
+          <span class="eyebrow-caps">OUR STORY</span>
+          <h3 class="info-card__title">Travellers deserve more than standard sightseeing tours</h3>
+          <p class="about-p">
+            Diskovar was created with a simple idea: travellers deserve more than standard sightseeing tours.
+          </p>
+          <p class="about-p">
+            Every destination has something unique to offer, and the best way to discover it is often through the knowledge and experience of someone who knows the place.
+          </p>
+          <p class="about-p">
+            We recognised the need for a platform where travellers could connect with local experts, explore different tour options, communicate their requirements and arrange experiences that suit their individual interests.
+          </p>
+          <p class="about-p"><strong>That is why we built Diskovar.</strong></p>
+          <p class="about-p">
+            We bring travellers and local travel professionals together through one platform, making it easier to discover destinations through the people who know them best.
+          </p>
+        </article>
+
+        <!-- What We Do -->
+        <article class="info-card">
+          <span class="eyebrow-caps">WHAT WE DO</span>
+          <h3 class="info-card__title">Find and arrange travel experiences around the world</h3>
+          <p class="about-p">
+            Diskovar makes it easier for travellers to find and arrange travel experiences around the world. Through our platform, travellers can:
+          </p>
+          <ul class="check-list">
+            <li>Discover private and group tours across different destinations.</li>
+            <li>Connect with local tour guides and operators.</li>
+            <li>Submit personalised travel enquiries.</li>
+            <li>Request customised itineraries.</li>
+            <li>Compare tour proposals and pricing.</li>
+            <li>Communicate with service providers.</li>
+            <li>Arrange sightseeing tours and multi-day experiences.</li>
+            <li>Explore cultural, historical, culinary and adventure activities.</li>
+          </ul>
+          <p class="about-p" style="margin-top: 14px;">
+            From a few hours exploring a city to an extended journey across a country, Diskovar helps travellers find experiences that fit their plans.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS STRIP ================= -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-item__num">150K+</div>
+          <div class="stat-item__label">Happy Travellers</div>
+          <span class="stat-item__icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </span>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-item__num">50+</div>
+          <div class="stat-item__label">Global Destinations</div>
+          <span class="stat-item__icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </span>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-item__num">98%</div>
+          <div class="stat-item__label">Satisfaction Rate</div>
+          <span class="stat-item__icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </span>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-item__num">5,000+</div>
+          <div class="stat-item__label">Verified Tours</div>
+          <span class="stat-item__icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCENIC 98% HAPPY BANNER ================= -->
+  <section class="scenic-banner">
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1920&q=80"
+      class="scenic-banner__img"
+    >
+      <source src="152816-803733183_medium.mp4" type="video/mp4" />
+    </video>
+    <div class="scenic-banner__overlay"></div>
+    <div class="container scenic-banner__inner">
+      <div class="scenic-banner__box">
+        <span class="scenic-badge" aria-hidden="true">&#9654;</span>
+        <p class="scenic-banner__text">
+          Explore More. Experience More. Discover with Diskovar.
+        </p>
+        <div class="scenic-banner__stat">
+          <strong>98%</strong> <span>Happy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR MISSION & OUR VISION ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="two-col-cards">
+        <article class="mv-card mv-card--light">
+          <div class="mv-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+          </div>
+          <h3 class="mv-card__title">Our Mission</h3>
+          <p>
+            Our mission is to make personalised travel experiences accessible to travellers worldwide by connecting them with local guides and travel professionals.
+          </p>
+          <p>
+            We aim to simplify the process of discovering, planning and booking tours while creating opportunities for local travel professionals to showcase their knowledge, expertise and services to an international audience.
+          </p>
+        </article>
+
+        <article class="mv-card mv-card--dark">
+          <div class="mv-card__icon mv-card__icon--dark">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+          </div>
+          <h3 class="mv-card__title">Our Vision</h3>
+          <p>
+            Our vision is to become a trusted global marketplace for local travel experiences, where travellers can discover destinations through authentic local knowledge and service providers can grow their businesses by reaching travellers from around the world.
+          </p>
+          <p>
+            We want to build a travel community that values local expertise, meaningful experiences and personal connections.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE DISKOVAR (6 CARDS) ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow-italic">Why Diskovar</span>
+        <h2 class="section-title">Why Choose Diskovar?</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <h3>Personalised Travel Experiences</h3>
+          <p>Every traveller has different interests and expectations. We make it easier to find tours and experiences that match your preferences, schedule and budget.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <h3>Local Knowledge</h3>
+          <p>Discover destinations with local guides and operators who bring their own knowledge, experience and perspective to every journey.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+          </div>
+          <h3>Choice and Flexibility</h3>
+          <p>Explore different tour options, compare proposals and find experiences that suit your travel plans.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <h3>Direct Communication</h3>
+          <p>Communicate with guides and operators to discuss your requirements, clarify arrangements and plan your experience.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+          </div>
+          <h3>Experiences Around the World</h3>
+          <p>Discover tours, activities and travel experiences across multiple countries and destinations through one platform.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+          </div>
+          <h3>Support Throughout Your Booking</h3>
+          <p>Our team is available to assist with booking-related enquiries, payment questions, cancellations and other platform-related concerns.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOR TRAVELLERS & FOR TOUR GUIDES ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="two-col-cards">
+        <!-- For Travellers -->
+        <article class="audience-card audience-card--warm">
+          <span class="eyebrow-caps">FOR TRAVELLERS</span>
+          <h3 class="info-card__title">Planning a trip should be exciting, not complicated</h3>
+          <p class="about-p">
+            Whether you are travelling alone, with family, with friends or as part of a group, Diskovar helps you discover experiences that make your journey special.
+          </p>
+          <p class="about-p">
+            Find local guides, explore different tour proposals and arrange experiences based on what matters most to you.
+          </p>
+          <p class="audience-quote">Your journey, your interests, your way of exploring.</p>
+          <div class="audience-card__actions">
+            <button type="button" class="btn-primary open-plan-trigger">Plan My Trip</button>
+            <a href="index.html#destinations" class="btn-outline">Explore Tours</a>
+          </div>
+        </article>
+
+        <!-- For Tour Guides and Operators -->
+        <article class="audience-card">
+          <span class="eyebrow-caps">FOR TOUR GUIDES AND OPERATORS</span>
+          <h3 class="info-card__title">Local professionals are at the heart of meaningful travel</h3>
+          <p class="about-p">
+            Diskovar provides a platform where independent guides, tour operators and travel service providers can showcase their services and connect with travellers from different parts of the world. By joining Diskovar, service providers can:
+          </p>
+          <ul class="check-list check-list--two-col">
+            <li>Create a professional profile.</li>
+            <li>Showcase their tours and experiences.</li>
+            <li>Reach international travellers.</li>
+            <li>Receive travel enquiries.</li>
+            <li>Submit personalised tour proposals.</li>
+            <li>Communicate with potential clients.</li>
+            <li>Grow their presence in the global travel market.</li>
+          </ul>
+          <p class="about-p" style="margin-top: 12px;">
+            We aim to create opportunities for local travel professionals to expand their reach and connect with travellers looking for authentic experiences.
+          </p>
+          <div class="audience-card__actions">
+            <button type="button" class="btn-primary" id="openGuideModal">Become a Guide</button>
+            <button type="button" class="btn-outline" id="openOperatorModal">Become an Operator</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW DISKOVAR WORKS ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow-italic">The Platform Experience</span>
+        <h2 class="section-title">How Diskovar works</h2>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-badge">STEP 01</span>
+          <h3>Explore &amp; Discover</h3>
+          <p>Browse thousands of curated tours, skip-the-line attractions, and local guide profiles in top cities worldwide.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-badge">STEP 02</span>
+          <h3>Book with Ease</h3>
+          <p>Select your date, choose your group size, and confirm your booking instantly with zero hassle.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-badge">STEP 03</span>
+          <h3>Create Unforgettable Memories</h3>
+          <p>Meet your local guide, unlock insider perspectives, and immerse yourself in an extraordinary experience.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR COMMITMENT ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="commitment-box">
+        <div class="commitment-box__left">
+          <span class="eyebrow-caps">OUR COMMITMENT</span>
+          <h3>Transparency, convenience and meaningful travel connections</h3>
+        </div>
+        <div class="commitment-box__right">
+          <p>
+            At Diskovar, we are committed to building a platform that values transparency, convenience and meaningful travel connections.
+          </p>
+          <p>
+            We continuously work towards improving our platform, simplifying the booking experience and making it easier for travellers and service providers to connect.
+          </p>
+          <p>
+            We believe that the best travel experiences are not always about where you go, but about the people you meet and the stories you discover along the way.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MINT CTA BOX ================= -->
+  <section class="section section--tight-top">
+    <div class="container">
+      <div class="mint-cta-box">
+        <h2>Explore More. Experience More. Discover with Diskovar.</h2>
+        <p>
+          Every destination has a story waiting to be discovered. Let Diskovar help you find the people and experiences that bring that story to life.
+        </p>
+        <p class="mint-cta-box__sub">Start exploring your next journey with Diskovar.</p>
+        <div class="mint-cta-box__actions">
+          <a href="index.html#destinations" class="btn-primary">Start Exploring &rarr;</a>
+          <button type="button" class="btn-outline open-plan-trigger">Plan My Trip</button>
+        </div>
+        <div class="mint-cta-box__meta">
+          <strong>Diskovar</strong> &nbsp;&bull;&nbsp; Operated by Tripnblink Global Private Limited &nbsp;&bull;&nbsp; Website: <a href="index.html" class="accent-text">www.diskovar.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="section section--tight-top" id="faq">
+    <div class="container">
+      <div class="faq-header">
+        <div>
+          <span class="eyebrow-caps">FREQUENTLY ASKED QUESTIONS</span>
+          <h2 class="about-heading-lg">Helpful answers for smart travelers</h2>
+        </div>
+        <a href="#footer" class="faq-contact-link">Contact Us &rarr;</a>
+      </div>
+
+      <div class="faq-grid" id="faqGrid">
+        <!-- Left Column -->
+        <div class="faq-col">
+          <div class="faq-item open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>What is Diskovar?</span>
+              <span class="faq-toggle">&minus;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Diskovar is a global travel marketplace that connects curious travelers with verified local guides and trusted tour operators, so you can discover, plan and book authentic experiences in a blink.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I book a tour or a local guide?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Simply search for your destination and preferred date, choose a private or group experience, and submit your booking request or enquiry directly on the platform.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are the guides and operators verified?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Every guide and tour operator goes through a verification and profile review process before appearing on Diskovar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are there any hidden fees?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. All tour proposals and starting prices are displayed transparently before you confirm your booking.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I plan a custom trip?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Click "Plan My Trip" in the header or on this page to submit your destination, dates, and preferences for a customised itinerary.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="faq-col">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How can I become a local guide?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Click "Become a Guide" to complete your free registration with your languages, experience, and the cities you cover, and our team will review your application.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>I run a tour company &mdash; can I list my tours?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. Use "Become an Operator" to create your company profile, publish private and group tours, and receive direct enquiries from global travellers.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I cancel or change my booking?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, cancellations and modifications follow the tour's cancellation policy shown at checkout, and our support team is happy to assist you.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Is my payment information secure?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. All payments are processed through encrypted, PCI-compliant payment channels including Visa, Mastercard, Discover, and Apple Pay.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How can I contact customer support?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>You can reach our support team anytime via the "Contact Us" link in the navigation bar or footer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER & FOOTER ================= -->
+  <footer class="footer" id="footer">
+    <div class="footer__decor footer__decor--left" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="currentColor"><path d="M40 190 C45 140 50 110 65 80 C45 90 25 100 10 115 C20 90 40 75 62 70 C40 60 20 55 5 55 C25 45 48 48 68 60 C60 38 50 20 40 5 C58 18 72 36 78 58 C88 38 105 22 125 15 C110 32 98 48 90 66 C115 58 140 58 165 65 C138 70 112 75 90 82 C110 95 130 112 145 132 C120 118 98 102 80 92 C70 120 65 150 62 190 Z" /></svg>
+    </div>
+    <div class="footer__decor footer__decor--right" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="currentColor"><path d="M160 190 C155 140 150 110 135 80 C155 90 175 100 190 115 C180 90 160 75 138 70 C160 60 180 55 195 55 C175 45 152 48 132 60 C140 38 150 20 160 5 C142 18 128 36 122 58 C112 38 95 22 75 15 C90 32 102 48 110 66 C85 58 60 58 35 65 C62 70 88 75 110 82 C90 95 70 112 55 132 C80 118 102 102 120 92 C130 120 135 150 138 190 Z" /></svg>
+    </div>
+
+    <div class="container">
+      <div class="newsletter">
+        <h3 class="newsletter__title">Sign up now for amazing travel offers and deals!</h3>
+        <form class="newsletter__form" id="newsletterForm">
+          <span class="newsletter__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </span>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email ..." required />
+          <button type="submit" class="newsletter__submit">SUBSCRIBE</button>
+        </form>
+        <p class="newsletter__note">
+          We are committed to protecting your <a href="#footer"><strong>privacy policy</strong></a>.
+        </p>
+      </div>
+
+      <hr class="footer__divider" />
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">DISK<span class="logo-pin-dark">O</span>VAR</div>
+          <p class="footer__tagline">
+            Discover world-class destinations and create memorable travel experiences with Diskovar.
+          </p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="about.html#faq">How It Works</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="index.html#partner-cta">Become a Guide</a></li>
+            <li><a href="index.html#partner-cta">Become an Operator</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Payment Policy</a></li>
+            <li><a href="#">Cancellation &amp; Refund Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#" class="open-auth-trigger">Register</a></li>
+            <li><a href="#" class="open-auth-trigger">Login</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html#group-tours">Group Tour</a></li>
+            <li><a href="index.html#private-tours">Private Tour</a></li>
+            <li><a href="#" class="open-plan-trigger">Plan Your Trip</a></li>
+            <li><a href="index.html#guides">Tour Guide Profiles</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="about.html#faq">How It Works</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 <span class="accent-text">Diskovar</span>. All rights reserved.</p>
+        <div class="footer__payments">
+          <span>Payment Channels</span>
+          <span class="pay-badge pay-badge--visa">VISA</span>
+          <span class="pay-badge pay-badge--mc" aria-label="Mastercard">
+            <span class="mc-c1"></span><span class="mc-c2"></span>
+          </span>
+          <span class="pay-badge pay-badge--disc">DISCOVER</span>
+          <span class="pay-badge pay-badge--apay">Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE MODAL ================= -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h3 class="modal__title" id="modalTitle">Plan My Trip</h3>
+      <p class="modal__subtitle" id="modalSubtitle"></p>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
