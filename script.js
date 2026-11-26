@@ -346,7 +346,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.getElementById("openPlanModal").addEventListener("click", openPlanTripModal);
+  document.getElementById("openPlanModal")?.addEventListener("click", openPlanTripModal);
   document.querySelectorAll(".open-plan-trigger").forEach((el) => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
@@ -375,8 +375,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.getElementById("openGuideModal").addEventListener("click", () => openPartnerModal("Guide"));
-  document.getElementById("openOperatorModal").addEventListener("click", () => openPartnerModal("Operator"));
+  document.getElementById("openGuideModal")?.addEventListener("click", () => openPartnerModal("Guide"));
+  document.getElementById("openOperatorModal")?.addEventListener("click", () => openPartnerModal("Operator"));
 
   function openAuthModal() {
     openModal(
@@ -397,7 +397,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.getElementById("openAuthModal").addEventListener("click", openAuthModal);
+  document.getElementById("openAuthModal")?.addEventListener("click", openAuthModal);
   document.querySelectorAll(".open-auth-trigger").forEach((el) => {
     el.addEventListener("click", (e) => {
       e.preventDefault();
@@ -504,7 +504,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ---------------- NEWSLETTER ---------------- */
-  document.getElementById("newsletterForm").addEventListener("submit", (e) => {
+  document.getElementById("newsletterForm")?.addEventListener("submit", (e) => {
     e.preventDefault();
     const emailInput = document.getElementById("newsletterEmail");
     const email = emailInput.value.trim();
