@@ -348,6 +348,7 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: center 45%;
+  transform: translateZ(0);
 }
 
 .hero__overlay {
@@ -2907,11 +2908,36 @@ button {
    ========================================================= */
 .scroll-reveal {
   opacity: 0;
-  transform: translateY(38px);
+  transform: translateY(24px);
   transition:
-    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
-    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
-  will-change: opacity, transform;
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+}
+
+@media (max-width: 768px) {
+  .scroll-reveal {
+    transform: translateY(14px);
+    transition:
+      opacity 0.35s ease-out,
+      transform 0.35s ease-out;
+  }
+
+  .about-split-badge,
+  .contact-pill-card {
+    backdrop-filter: none;
+  }
+}
+
+@media (hover: none) {
+  .place-card:hover,
+  .guide-card:hover,
+  .tour-card:hover,
+  .article-card:hover,
+  .feature-card:hover,
+  .plan-why-card:hover,
+  .plan-cat-card:hover {
+    transform: none;
+  }
 }
 
 .scroll-reveal.is-visible {

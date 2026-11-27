@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
     card.setAttribute("aria-label", `Explore ${item.name}`);
 
     card.innerHTML = `
-      <img src="${item.img}" alt="${item.name}" loading="lazy" />
+      <img src="${item.img}" alt="${item.name}" loading="lazy" decoding="async" />
       <div class="place-card__overlay">
         <div class="place-card__info">
           <span class="place-card__name">${item.name}</span>
@@ -608,7 +608,39 @@ document.addEventListener("DOMContentLoaded", () => {
 
   revealTargets.forEach((el) => revealObserver.observe(el));
   revealInViewport();
-  window.addEventListener("scroll", revealInViewport, { passive: true });
+
+  // Smart Video Playback: pause off-screen videos to prevent mobile scroll lag
+  const bgVideos = document.querySelectorAll("video");
+  if (bgVideos.length) {
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    const isSlowConn = conn && (conn.saveData || conn.effectiveType === "slow-2g" || conn.effectiveType === "2g");
+
+    bgVideos.forEach((vid) => {
+      vid.setAttribute("playsinline", "");
+      vid.muted = true;
+      if (isSlowConn) {
+        vid.preload = "none";
+        vid.pause();
+      }
+    });
+
+    if (!isSlowConn && "IntersectionObserver" in window) {
+      const videoObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            const vid = entry.target;
+            if (entry.isIntersecting) {
+              vid.play().catch(() => {});
+            } else {
+              vid.pause();
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      bgVideos.forEach((vid) => videoObserver.observe(vid));
+    }
+  }
 });
 
 /* =========================================================
